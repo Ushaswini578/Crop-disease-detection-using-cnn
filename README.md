@@ -27,3 +27,5 @@ Precision farming
 Early disease detection
 Crop health monitoring
 Farmer decision support systems
+Author 
+Bhattaram Ushaswini Abhigna
